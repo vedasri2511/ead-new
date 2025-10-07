@@ -1,0 +1,22 @@
+# dependencies
+/node_modules
+/marks-backend/node_modules
+/marks-client/node_modules
+
+# environment variables
+.env
+/marks-backend/.env
+
+# build files
+/marks-client/build
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
